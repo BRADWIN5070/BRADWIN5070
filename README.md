@@ -1,4 +1,4 @@
-# Hi, I'm Bradwin 👋
+# Hi, I'm Bradwin 
 
 **Software Engineering Student** · Backend & AI Infrastructure · Building practical systems that solve real cost and reliability problems.
 
