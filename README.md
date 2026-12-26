@@ -4,7 +4,7 @@
 
 ---
 
-## 🚀 Featured Project
+##  Featured Project
 
 ### AcmeCorp AI — LLM Gateway Control Room Simulator
 A central proxy and control plane for LLM traffic: per-team budgets, atomic Redis token-bucket rate limiting, multi-provider failover, live dashboard, and a built-in traffic simulator for reproducible demos.
@@ -29,7 +29,7 @@ A new project focused on low-latency systems and quantitative infrastructure. Co
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 **Languages:** Python · C++ (learning) · SQL  
 **Backend:** FastAPI · Redis · REST APIs · Async I/O  
@@ -39,7 +39,7 @@ A new project focused on low-latency systems and quantitative infrastructure. Co
 
 ---
 
-## 📌 What I'm Working On
+##  What I'm Working On
 
 - Building low-latency, cost-aware AI infrastructure projects
 - Exploring quantitative systems, performance optimization, and backend reliability
@@ -47,7 +47,7 @@ A new project focused on low-latency systems and quantitative infrastructure. Co
 
 ---
 
-## 📫 Connect
+##  Connect
 
 - **Email:** [parv5060@gmail.com](mailto:parv5060@gmail.com)
 - **Portfolio:** [bradworks.netlify.app](https://bradworks.netlify.app)
