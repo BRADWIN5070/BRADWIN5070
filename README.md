@@ -6,13 +6,13 @@
 
 ##  Featured Project
 
-### AcmeCorp AI — LLM Gateway Control Room Simulator
-A central proxy and control plane for LLM traffic: per-team budgets, atomic Redis token-bucket rate limiting, multi-provider failover, live dashboard, and a built-in traffic simulator for reproducible demos.
+### AcmeCorp AI — LLM Gateway with Fallback Routing (Control Room Simulator)
+A central proxy and control plane for LLM traffic: per-team budgets, atomic Redis token-bucket rate limiting, automatic multi-provider fallback routing, live dashboard, and a built-in traffic simulator for reproducible demos.
 
 - **Stack:** Python, FastAPI, Redis (Lua), Streamlit, Docker, pytest
 - **Highlights:**
   - Atomic token-bucket rate limiting via Redis Lua scripts
-  - Automatic provider failover (ProviderA → B → C)
+  - Automatic provider failover (ProviderA → B → C) with fallback routing
   - Real-time control room: crash providers, fire traffic, watch failovers
   - Budget enforcement + cost burn-rate prediction
   - Fully reproducible with `docker compose up`
