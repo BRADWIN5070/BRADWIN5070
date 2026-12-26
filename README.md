@@ -1,7 +1,5 @@
-## Hi there 👋
-
 <!--
-# Hi, I'm BRADWIN 👋
+## Hi, I'm BRADWIN 👋
 
 **Software Engineering Student** · Backend & AI Infrastructure · Building practical systems that solve real cost and reliability problems.
 
