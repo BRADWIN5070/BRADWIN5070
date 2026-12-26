@@ -47,11 +47,4 @@ A new project focused on low-latency systems and quantitative infrastructure. Co
 
 ---
 
-##  Connect
-
-- **Email:** [parv5060@gmail.com](mailto:parv5060@gmail.com)
-- **Portfolio:** [bradworks.netlify.app](https://bradworks.netlify.app)
-
----
-
 *Currently seeking opportunities where I can build systems that are fast, observable, and cost-efficient.*
