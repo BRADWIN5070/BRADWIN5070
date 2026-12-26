@@ -1,16 +1,53 @@
 ## Hi there 👋
 
 <!--
-**BRADWIN5070/BRADWIN5070** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm BRADWIN 👋
 
-Here are some ideas to get you started:
+**Software Engineering Student** · Backend & AI Infrastructure · Building practical systems that solve real cost and reliability problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+---
+
+##  Featured Project
+
+### AcmeCorp AI — LLM Gateway Control Room Simulator
+A central proxy and control plane for LLM traffic: per-team budgets, atomic Redis token-bucket rate limiting, multi-provider failover, live dashboard, and a built-in traffic simulator for reproducible demos.
+
+- **Stack:** Python, FastAPI, Redis (Lua), Streamlit, Docker, pytest
+- **Highlights:**
+  - Atomic token-bucket rate limiting via Redis Lua scripts
+  - Automatic provider failover (ProviderA → B → C)
+  - Real-time control room: crash providers, fire traffic, watch failovers
+  - Budget enforcement + cost burn-rate prediction
+  - Fully reproducible with `docker compose up`
+- **Repo:** [llm-gateway-sim](https://github.com/yourusername/llm-gateway-sim)
+
+---
+
+##  Tech Stack
+
+**Languages:** Python · C++ (learning) · SQL  
+**Backend:** FastAPI · Redis · REST APIs · Async I/O  
+**Infra & DevOps:** Docker · Docker Compose · Linux  
+**Observability:** Prometheus · Grafana (basics) · Streamlit dashboards  
+**Testing:** pytest · pytest-asyncio
+
+---
+
+##  What I'm Working On
+
+- Building low-latency, cost-aware AI infrastructure projects
+- Exploring quantitative systems, performance optimization, and backend reliability
+- Open to internships and junior backend / AI-infra roles
+
+---
+
+##  Connect
+
+- **Email:** parv5060@Gmail.com
+- **LinkedIn:** parv-bhatnagar
+- **Portfolio:** bradworks.netlify.app
+
+---
+
+*Currently seeking opportunities where I can build systems that are fast, observable, and cost-efficient.*
 -->
