@@ -1,51 +1,32 @@
-<!--
-## Hi, I'm BRADWIN 👋
+# Hi, I'm Bradwin
 
-**Software Engineering Student** · Backend & AI Infrastructure · Building practical systems that solve real cost and reliability problems.
+**Backend and AI infrastructure developer** building reliable systems for cost-aware LLM traffic, quantitative analysis, and web experiences.
 
----
+## Featured projects
 
-##  Featured Project
+### [LLM Gateway](https://github.com/BRADWIN5070/llm-gateway-with-fallback-routing)
+LLM gateway with fallback routing and cost-aware infrastructure.
 
-### AcmeCorp AI — LLM Gateway Control Room Simulator
-A central proxy and control plane for LLM traffic: per-team budgets, atomic Redis token-bucket rate limiting, multi-provider failover, live dashboard, and a built-in traffic simulator for reproducible demos.
+### [Monte Carlo Portfolio Risk](https://github.com/BRADWIN5070/Monte-Carlo-Portfolio-Risk)
+A Monte Carlo simulation project for portfolio risk analysis.
 
-- **Stack:** Python, FastAPI, Redis (Lua), Streamlit, Docker, pytest
-- **Highlights:**
-  - Atomic token-bucket rate limiting via Redis Lua scripts
-  - Automatic provider failover (ProviderA → B → C)
-  - Real-time control room: crash providers, fire traffic, watch failovers
-  - Budget enforcement + cost burn-rate prediction
-  - Fully reproducible with `docker compose up`
-- **Repo:** [llm-gateway-sim](https://github.com/yourusername/llm-gateway-sim)
+### [Visiting Card](https://github.com/BRADWIN5070/Visiting-Card)
+A clean personal web profile built with HTML.
 
----
+## Tech stack
 
-##  Tech Stack
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-**Languages:** Python · C++ (learning) · SQL  
-**Backend:** FastAPI · Redis · REST APIs · Async I/O  
-**Infra & DevOps:** Docker · Docker Compose · Linux  
-**Observability:** Prometheus · Grafana (basics) · Streamlit dashboards  
-**Testing:** pytest · pytest-asyncio
+## About
 
----
+- Building practical backend and AI-infrastructure projects
+- Interested in reliability, observability, and quantitative systems
+- Open to internship and junior backend or AI-infrastructure opportunities
 
-##  What I'm Working On
+## Connect
 
-- Building low-latency, cost-aware AI infrastructure projects
-- Exploring quantitative systems, performance optimization, and backend reliability
-- Open to internships and junior backend / AI-infra roles
-
----
-
-##  Connect
-
-- **Email:** parv5060@Gmail.com
-- **LinkedIn:** parv-bhatnagar
-- **Portfolio:** bradworks.netlify.app
-
----
-
-*Currently seeking opportunities where I can build systems that are fast, observable, and cost-efficient.*
--->
+[![Portfolio](https://img.shields.io/badge/Portfolio-bradworks.netlify.app-111827?style=for-the-badge)](https://bradworks.netlify.app)
+[![Email](https://img.shields.io/badge/Email-parv5060%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:parv5060@gmail.com)
