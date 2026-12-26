@@ -1,10 +1,10 @@
-# Hi, I'm Bradwin 👋
+# Hi, I'm Bradwin 
 
 **Backend & AI Infrastructure Developer** — building systems that are fast, observable, and cost-aware.
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 ### [LLM Gateway with Fallback Routing](https://github.com/BRADWIN5070/llm-gateway-with-fallback-routing)
 A central control plane for LLM traffic: per-team API keys, atomic Redis Lua token-bucket rate limiting, budget enforcement, and automatic multi-provider failover — with a live dashboard, traffic simulator, and reproducible demos.
@@ -28,7 +28,7 @@ A new project focused on [short one-line description]. Coming soon.
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 **Languages:** Python · C++ (learning) · SQL  
 **Backend:** FastAPI · Redis · REST APIs · Async I/O  
@@ -43,7 +43,7 @@ A new project focused on [short one-line description]. Coming soon.
 
 ---
 
-## 📌 What I'm Working On
+##  What I'm Working On
 
 - Building low-latency, cost-aware AI infrastructure
 - Exploring reliability engineering, observability, and quantitative systems
@@ -51,7 +51,7 @@ A new project focused on [short one-line description]. Coming soon.
 
 ---
 
-## 📫 Connect
+##  Connect
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-bradworks.netlify.app-111827?style=for-the-badge)](https://bradworks.netlify.app)
 [![Email](https://img.shields.io/badge/Email-parv5060%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:parv5060@gmail.com)
